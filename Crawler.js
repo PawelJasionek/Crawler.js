@@ -50,8 +50,8 @@ const getAllURLsFromHTML = async (htmlBody, baseUrl, foundURLs) => {
                     }   
                 }
             }
+                
 
-    
     }
 }
 
